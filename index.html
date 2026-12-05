@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bridal Arms Workouts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Figtree:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: upbeat studio, quick to use mid-workout
+   IDEA: a pilates class punch card — pick today's day, tap, go
+   PICTURE: the "up next" card and a 15-stamp progress strip
+   COLOUR and TYPE: blush ground, deep plum ink, bangle-pink accent; Instrument Serif + Figtree
+   LAYOUT: up-next hero, series tabs, list of day cards */
+:root{color-scheme:light dark;
+--bg:light-dark(#fbeef1,#1d0f15);--card:light-dark(#ffffff,#2a1720);--ink:light-dark(#2b1320,#f8e6ec);
+--soft:light-dark(#7a5864,#c9a9b5);--pink:light-dark(#e2457a,#ff6f9c);--pinkbg:light-dark(#fbd3df,#4a1f30);
+--line:light-dark(#efd5dd,#3d2430);--sage:light-dark(#4f7a5f,#8fc4a1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"Instrument Serif",Georgia,serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+.wrap{max-width:900px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+.top h1{font-size:clamp(36px,6vw,52px)}
+.top p{margin:4px 0 0;color:var(--soft)}
+.hero{background:var(--pink);color:#fff;border-radius:24px;padding:clamp(20px,4vw,32px);display:grid;gap:16px;
+  box-shadow:0 18px 40px -20px rgba(226,69,122,.7)}
+.hero .lab{font-weight:600;opacity:.85}
+.hero h2{font-size:clamp(32px,5.5vw,48px)}
+.hero .meta{opacity:.92}
+.hero .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.go{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#b8255a;font-weight:700;text-decoration:none;
+  border-radius:999px;padding:12px 22px;min-height:48px}
+.ghost{background:transparent;border:2px solid rgba(255,255,255,.7);color:#fff;border-radius:999px;padding:10px 18px;min-height:48px;font-weight:600}
+.stamps{display:grid;grid-template-columns:repeat(15,minmax(0,1fr));gap:5px}
+.stamps span{aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.65)}
+.stamps span.on{background:#fff;border-color:#fff}
+.stamps span.next{border-style:dashed;border-color:#fff}
+</style>
+<header class="top">
+  <div><h1>Bridal Arms</h1><p>Gabby George's arm series, every day in one place.</p></div>
+</header>
+<section class="hero" id="hero" aria-live="polite"></section>
+
+<style>
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin:28px 0 14px}
+.tab{border:2px solid var(--line);background:var(--card);border-radius:999px;padding:9px 16px;min-height:44px;font-weight:600}
+.tab[aria-selected=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.note{color:var(--soft);margin:0 0 14px;font-size:15px}
+.list{display:grid;gap:10px;list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:56px minmax(0,1fr) auto;gap:14px;align-items:center;background:var(--card);
+  border:1px solid var(--line);border-radius:18px;padding:12px 14px}
+.item.done{opacity:.62}
+.num{width:56px;height:56px;border-radius:16px;background:var(--pinkbg);display:grid;place-items:center;
+  font-family:"Instrument Serif",serif;font-size:30px;line-height:1;color:var(--pink)}
+.item.done .num{background:var(--sage);color:#fff}
+.t{font-weight:700;display:block;text-decoration:none}
+.t:hover{color:var(--pink)}
+.d{color:var(--soft);font-size:14px;display:flex;gap:4px 12px;flex-wrap:wrap}
+.d b{font-weight:600;color:var(--ink)}
+.acts{display:flex;gap:6px;align-items:center}
+.play{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--pink);color:#fff;text-decoration:none}
+.chk{width:44px;height:44px;border-radius:50%;border:2px solid var(--line);background:transparent;display:grid;place-items:center}
+.item.done .chk{background:var(--sage);border-color:var(--sage);color:#fff}
+@media(max-width:520px){.item{grid-template-columns:44px minmax(0,1fr);}.num{width:44px;height:44px;font-size:24px;border-radius:12px}
+  .acts{grid-column:1/-1;justify-content:flex-end}}
+.foot{margin-top:28px;color:var(--soft);font-size:14px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.foot button{background:none;border:0;text-decoration:underline;color:var(--soft);min-height:44px}
+</style>
+<style>
+.player{position:fixed;inset:0;background:rgba(20,6,12,.78);display:none;place-items:center;padding:16px;z-index:10}
+.player.open{display:grid}
+.pbox{background:var(--card);border-radius:22px;padding:14px;width:min(380px,100%);max-height:100%;display:grid;gap:10px;grid-template-rows:auto minmax(0,1fr) auto}
+.phead{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.phead b{font-family:"Instrument Serif",serif;font-weight:400;font-size:24px;line-height:1.1}
+.x{width:44px;height:44px;border-radius:50%;border:0;background:var(--pinkbg);color:var(--pink);font-size:22px;flex:none}
+.frame{aspect-ratio:9/16;max-height:calc(100vh - 170px);width:100%;margin:0 auto;border-radius:14px;overflow:hidden;background:#000}
+.frame iframe{width:100%;height:100%;border:0;display:block}
+.pfoot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:14px}
+.pfoot a{color:var(--soft)}
+.pfoot button{background:var(--pink);color:#fff;border:0;border-radius:999px;padding:8px 16px;min-height:44px;font-weight:700}
+</style>
+<div class="player" id="player" role="dialog" aria-modal="true" aria-labelledby="ptitle">
+  <div class="pbox">
+    <div class="phead"><b id="ptitle"></b><button class="x" id="pclose" type="button" aria-label="Close player">&times;</button></div>
+    <div class="frame" id="pframe"></div>
+    <div class="pfoot"><a id="plink" href="#" target="_blank" rel="noopener">Not loading? Open in TikTok</a><button id="pdone" type="button">Mark done</button></div>
+  </div>
+</div>
+<nav class="tabs" role="tablist" id="tabs"></nav>
+<p class="note" id="note"></p>
+<ul class="list" id="list"></ul>
+<footer class="foot">
+  <span>Tap a workout to play it right here. Tap the circle to mark a day done.</span>
+  <button id="reset" type="button">Clear checkmarks for this series</button>
+</footer>
+</div>
+
+<script>
+{
+const U='https://www.tiktok.com/@gabbylgeorge/';
+const S={
+ s2:{name:'Series 2.0',note:'The 15-day program: one short workout a day, Day 1 through Day 14, plus a wrap-up video.',track:true,items:[
+  ['7499862581071383838','Day 1','Triceps, back, biceps & shoulders','7 min','9.6','2 lb bangles'],
+  ['7500221292562386207','Day 2','Triceps, back, biceps & shoulders','6 min','9.5','3 lb bars'],
+  ['7500601014148435230','Day 3','Triceps, back, biceps & shoulders','7 min','9.8','3 lb bars + 2 lb bangles (up to 5 lb)'],
+  ['7500955779734834462','Day 4','Posture, back, biceps & shoulders','7 min','9.7','3 lb bars + 2 lb bangles (up to 5 lb)'],
+  ['7501326391917497631','Day 5','Core-focused biceps, triceps & shoulders','7 min','9.8','3 lb bars'],
+  ['7501696797681716510','Day 6','Tiny weights, big burn: back, triceps & posture','7 min','9.8','2 lb wrist weights (2–3 lb max)'],
+  ['7502068592737930527','Day 7','Posture, back & shoulders','7 min','9.7','3 lb bars (2–5 lb)'],
+  ['7502440081228188959','Day 8','Shoulders, triceps & back','7 min','9.9','2 lb bangles + 3 lb bars (up to 5 lb)'],
+  ['7502821448747142430','Day 9','Cardio sculpt: shoulders, triceps & back','6 min','9.7','2 lb wrist weights (2–3 lb max)'],
+  ['7503204058501631262','Day 10','OG shoulders, biceps & triceps','7 min','9.8','3 lb bars (2–5 lb)'],
+  ['7503567766536965407','Day 11','Double trouble: shoulders & biceps','7 min','9.9','3 lb bars + 2 lb wrist weights'],
+  ['7503912827724352799','Day 12','Cardio arm sculpt & posture','7 min','9.8','2 lb wrist weights (2–3 lb)'],
+  ['7504288691691556126','Day 13','Shoulders, biceps & triceps','7 min','9.8','3 lb bars (2–5 lb)'],
+  ['7504656570882542879','Day 14','Double trouble: shoulders, triceps, biceps & back','7 min','9.9','3 lb bars + 2 lb wrist weights (5 lb)'],
+  ['7504658191716732190','Wrap-up','Series complete: Gabby’s check-in','','','',1]
+ ]},
+ s1:{name:'Series 1.0',note:'The original run from 2024, in playlist order. Lighter on details, so the captions are summarized.',track:true,items:[
+  ['7372237637471702318','Video 1','The kickoff: "shall I start a bridal arms series?"','','','' ],
+  ['7375205689431575851','Video 2','Friday fire arms','','',''],
+  ['7377401586806557998','Video 3','The series continues ("this is spicy")','','',''],
+  ['7382219176120749354','Video 4','Part 5: a 5-minute flow','5 min','',''],
+  ['7384166086201117995','Video 5','Part 6','','',''],
+  ['7387421176064150826','Video 6','Part 7: travel-friendly','','',''],
+  ['7388930889733983531','Video 7','Part 8: triceps','','',''],
+  ['7390003998503292203','Video 8','Part 9','','','2–3 lb hand weights'],
+  ['7390383149995298090','Video 9','The finale','','','2–3 lb hand weights'],
+  ['7372591336203144494','Video 10','Memorial Day weekend arms','','',''],
+  ['7543635944830717215','Bonus','Bridal Arms bonus','','9.7','Bala bangles']
+ ]},
+ s3:{name:'3.0 posts',note:'Bridal Arms 3.0 runs inside Gabby’s GGStudio app, so this TikTok playlist is mostly announcements plus one Day 3 clip.',track:false,items:[
+  ['7556266128683633951','Day 3 clip','Day 3 of Bridal Arms 3.0, about 8 minutes','~8 min','',''],
+  ['7555497503693507871','Announcement','Bridal Arms 3.0 is here: 14 days, all under 12 minutes','','','',1],
+  ['7555576843877829919','Promo','The program, built off your feedback','','','',1],
+  ['7555497787920567582','Photo post','Welcome to 3.0 (photo carousel)','','','',1,'photo']
+ ]}
+};
+const $=s=>document.getElementById(s);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let mem={};try{mem=JSON.parse(localStorage.getItem('ba-done')||'{}')}catch(e){}
+let cur='s2';try{cur=localStorage.getItem('ba-tab')||'s2'}catch(e){} if(!S[cur])cur='s2';
+const save=()=>{try{localStorage.setItem('ba-done',JSON.stringify(mem));localStorage.setItem('ba-tab',cur)}catch(e){}};
+const url=it=>U+(it[7]||'video')+'/'+it[0];
+const workouts=k=>S[k].items.filter(i=>!i[6]);
+function hero(){
+  const k=S[cur].track?cur:'s2',ser=S[k],w=workouts(k);
+  const nxt=w.find(i=>!mem[i[0]]);
+  const stamps=k==='s2'?'<div class="stamps" aria-label="Progress">'+w.map(i=>`<span class="${mem[i[0]]?'on':(nxt&&nxt[0]===i[0]?'next':'')}"></span>`).join('')+'</div>':'';
+  const doneN=w.filter(i=>mem[i[0]]).length;
+  if(!nxt){$('hero').innerHTML=`<div class="lab">${esc(ser.name)} · ${doneN} of ${w.length} done</div><h2>You finished the whole series.</h2>${stamps}<div class="row"><button class="ghost" id="restart" type="button">Start a new round</button></div>`;
+    $('restart').onclick=()=>{w.forEach(i=>delete mem[i[0]]);save();render()};return}
+  const m=[nxt[3],nxt[4]&&'Spice '+nxt[4],nxt[5]].filter(Boolean).map(esc).join(' · ');
+  $('hero').innerHTML=`<div class="lab">Up next in ${esc(ser.name)} · ${doneN} of ${w.length} done</div>
+   <h2>${esc(nxt[1])}: ${esc(nxt[2])}</h2>${m?`<div class="meta">${m}</div>`:''}${stamps}
+   <div class="row"><a class="go" href="${url(nxt)}" data-play="${nxt[0]}" target="_blank" rel="noopener">&#9654; Start ${esc(nxt[1])}</a>
+   <button class="ghost" id="mark" type="button">Mark done</button></div>`;
+  $('mark').onclick=()=>{mem[nxt[0]]=1;save();render()};
+}
+function list(){
+  const ser=S[cur];
+  $('tabs').innerHTML=Object.entries(S).map(([k,s])=>`<button class="tab" role="tab" aria-selected="${k===cur}" data-k="${k}">${esc(s.name)}</button>`).join('');
+  $('note').textContent=ser.note;
+  $('list').innerHTML=ser.items.map(i=>{
+    const done=!!mem[i[0]],canTrack=ser.track&&!i[6];
+    const num=(i[1].match(/\d+/)||[i[1]==='Bonus'?'+':'·'])[0];
+    const d=[i[3]&&`<span><b>${esc(i[3])}</b></span>`,i[4]&&`<span>Spice ${esc(i[4])}</span>`,i[5]&&`<span>${esc(i[5])}</span>`].filter(Boolean).join('');
+    return `<li class="item${done?' done':''}"><div class="num">${esc(num)}</div>
+     <div><a class="t" href="${url(i)}"${i[7]?'':` data-play="${i[0]}"`} target="_blank" rel="noopener">${esc(i[1])} · ${esc(i[2])}</a>${d?`<div class="d">${d}</div>`:''}</div>
+     <div class="acts">${canTrack?`<button class="chk" type="button" data-id="${i[0]}" aria-pressed="${done}" aria-label="Mark ${esc(i[1])} done">${done?'&#10003;':''}</button>`:''}
+     <a class="play" href="${url(i)}"${i[7]?'':` data-play="${i[0]}"`} target="_blank" rel="noopener" aria-label="Play ${esc(i[1])}">&#9654;</a></div></li>`}).join('');
+  $('reset').style.display=ser.track?'':'none';
+}
+function render(){hero();list()}
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){cur=b.dataset.k;save();render()}});
+$('list').addEventListener('click',e=>{const b=e.target.closest('.chk');if(b){const id=b.dataset.id;mem[id]?delete mem[id]:mem[id]=1;save();render()}});
+$('reset').onclick=()=>{S[cur].items.forEach(i=>delete mem[i[0]]);save();render()};
+const all=[].concat(...Object.values(S).map(s=>s.items.map(i=>[i,s])));
+let playing=null;
+function openPlayer(id){
+  const f=all.find(([i])=>i[0]===id);if(!f)return;const [it,ser]=f;playing=it;
+  $('ptitle').textContent=it[1]+' · '+it[2];
+  $('plink').href=url(it);
+  const fr=document.createElement('iframe');
+  fr.src='https://www.tiktok.com/player/v1/'+encodeURIComponent(id)+'?music_info=1&description=1&autoplay=1&rel=0';
+  fr.allow='autoplay; encrypted-media; fullscreen; picture-in-picture';fr.allowFullscreen=true;fr.title=it[1];
+  $('pframe').replaceChildren(fr);
+  const canMark=ser.track&&!it[6];$('pdone').style.display=canMark?'':'none';
+  $('pdone').textContent=mem[id]?'Done ✓':'Mark done';
+  $('player').classList.add('open');$('pclose').focus();
+}
+function closePlayer(){$('player').classList.remove('open');$('pframe').replaceChildren();playing=null}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-play]');if(a){e.preventDefault();openPlayer(a.dataset.play)}});
+$('pclose').onclick=closePlayer;
+$('player').addEventListener('click',e=>{if(e.target.id==='player')closePlayer()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&playing)closePlayer()});
+$('pdone').onclick=()=>{if(!playing)return;mem[playing[0]]=1;save();$('pdone').textContent='Done ✓';render()};
+render();
+}
+</script>
+</body>
+</html>
